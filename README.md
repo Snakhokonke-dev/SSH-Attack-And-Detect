@@ -79,5 +79,3 @@ Count failed logins per source address over a time window and alert above a thre
 # What I learned
 I learned how a failed SSH login appears in the server log, and how `journalctl`, `grep` and `wc -l` turn that log into a count a script can repeat.
 
-# Next steps
-Repeat the exercise across two machines so the logs show a real attacker address, then add a Windows version using Event Viewer.
